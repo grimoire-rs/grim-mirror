@@ -96,7 +96,7 @@ jobs:
           [ "$MIRROR_FILE" = grim-mirror ] || mv -f "test/bin/$MIRROR_FILE" test/bin/grim-mirror
           chmod +x test/bin/grim test/bin/grim-mirror
       - name: Install uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Setup Task
         uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
       - name: Setup OCX
